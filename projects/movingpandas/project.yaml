@@ -1,0 +1,81 @@
+slug: movingpandas
+display_name: MovingPandas
+
+provenance:
+  source_repo: "https://github.com/movingpandas/movingpandas"
+  source_commit: b321da5a7a27c5d6f9842d9f799aafd33f025b0c
+  source_url: "https://github.com/movingpandas/movingpandas/tree/b321da5a7a27c5d6f9842d9f799aafd33f025b0c"
+  retrieved_at: 2026-12-16
+  notes: "README at this commit links the issue tracker to Codeberg (https://codeberg.org/movingpandas/movingpandas/issues)."
+
+files:
+  - path: CONTRIBUTING.md
+    description: "Contributor guide; lines 43-45 are a note to automated agents about opting in to fast-tracked PR merging, the only AI-specific text in the repo"
+    source_path: CONTRIBUTING.md
+  - path: README.md
+    description: "Project README; no AI policy content, kept as context (contributing section, Codeberg issue tracker link)"
+    source_path: README.md
+  - path: CODE_OF_CONDUCT.md
+    description: "Code of conduct (Contributor Covenant 1.4); no mention of AI, kept as context for maintainer responsibilities and enforcement"
+    source_path: CODE_OF_CONDUCT.md
+
+coding:
+  stance:
+    explicit: null
+    implicit: []
+  scope:
+    explicit:
+      code: null
+      tests: null
+      docs_and_text: null
+      issues_and_pr_descriptions: null
+      review: null
+      autonomous_agents: null
+      contribution_types_not_defined: null
+    implicit:
+      code: null
+      comments: null
+      tests: null
+      docs_and_text: null
+      issues_and_pr_descriptions: null
+      review: null
+      autonomous_agents: null
+  stated_rationale:
+    explicit: []
+    implicit: []
+  guidance_on_use:
+    explicit:
+      level: null
+      types: []
+    implicit:
+      level: null
+      types: []
+      notes: ""
+      written_for: ""
+      not_ai_specific: ""
+  accountability:
+    explicit:
+      human_responsibility: null
+      disclosure: null
+      disclosure_format: []
+      enforcement: []
+      new_contributors: null
+    implicit:
+      disclosure_in_practice: null
+      notes: ""
+  context:
+    explicit:
+      project_size: ""
+      governance: null
+      decision_process: ""
+      domain: ""
+      policy_date: ""
+      policy_location: null
+      notes: ""
+    implicit:
+      contributors: ""
+      who_decides: ""
+      outside_activity: ""
+      when_ai_began: ""
+      ai_file_locations: ""
+      notes: ""
