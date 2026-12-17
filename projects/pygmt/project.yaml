@@ -12,14 +12,6 @@ files:
   - path: AUTHORSHIP.md
     description: ""
     source_path: AUTHORSHIP.md
-  - path: CONTRIBUTING.md
-    source_path: CONTRIBUTING.md
-  - path: doc-contributing.md
-    description: "Full contributors guide"
-    source_path: doc/contributing.md
-  - path: README.md
-    description: ""
-    source_path: README.md
   - path: CODE_OF_CONDUCT.md
     description: ""
     source_path: CODE_OF_CONDUCT.md
