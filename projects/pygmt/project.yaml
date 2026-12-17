@@ -12,7 +12,7 @@ files:
   - path: AUTHORSHIP.md
     description: ""
     source_path: AUTHORSHIP.md
-  - path: CONTRIBUTING.md"
+  - path: CONTRIBUTING.md
     source_path: CONTRIBUTING.md
   - path: doc-contributing.md
     description: "Full contributors guide"
