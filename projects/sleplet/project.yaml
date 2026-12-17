@@ -1,0 +1,75 @@
+slug: sleplet
+display_name: SLEPLET
+
+provenance:
+  source_repo: "https://github.com/astro-informatics/sleplet"
+  source_commit: 0a5d9fe187483487c78bd23db654092dce632c42
+  source_url: "https://github.com/astro-informatics/sleplet/tree/0a5d9fe187483487c78bd23db654092dce632c42"
+  retrieved_at: 2026-12-17
+  notes: ""
+
+files:
+  - path: CONTRIBUTING.md
+    description: ""
+    source_path: CONTRIBUTING.md
+
+coding:
+  stance:
+    explicit: null
+    implicit: []
+  scope:
+    explicit:
+      code: null
+      tests: null
+      docs_and_text: null
+      issues_and_pr_descriptions: null
+      review: null
+      autonomous_agents: null
+      contribution_types_not_defined: null
+    implicit:
+      code: null
+      comments: null
+      tests: null
+      docs_and_text: null
+      issues_and_pr_descriptions: null
+      review: null
+      autonomous_agents: null
+  stated_rationale:
+    explicit: []
+    implicit: []
+  guidance_on_use:
+    explicit:
+      level: null
+      types: []
+    implicit:
+      level: null
+      types: []
+      notes: ""
+      written_for: ""
+      not_ai_specific: ""
+  accountability:
+    explicit:
+      human_responsibility: null
+      disclosure: null
+      disclosure_format: []
+      enforcement: []
+      new_contributors: null
+    implicit:
+      disclosure_in_practice: null
+      notes: ""
+  context:
+    explicit:
+      project_size: ""
+      governance: null
+      decision_process: ""
+      domain: ""
+      policy_date: ""
+      policy_location: null
+      notes: ""
+    implicit:
+      contributors: ""
+      who_decides: ""
+      outside_activity: ""
+      when_ai_began: ""
+      ai_file_locations: ""
+      notes: ""
